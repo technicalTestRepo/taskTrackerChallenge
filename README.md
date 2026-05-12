@@ -1,4 +1,4 @@
-# HMCTS Task Management – Angular Frontend
+# Task Tracker – Angular Frontend
 
 This is the frontend application for the HMCTS Task Management system.  
 It is built using **=Angular 17**, **Standalone Components**, **Reactive Forms**, and **TailwindCSS**.
@@ -77,7 +77,7 @@ Includes tests for:
 - Spring Boot backend running locally
 
 
-# HMCTS Task Management – Spring Boot Backend
+# Task Tracker – Spring Boot Backend
 
 This is the backend API for the HMCTS Task Management system.  
 Built using Spring Boot
