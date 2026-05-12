@@ -1,0 +1,13 @@
+package com.technicaltest.hmcts.errorhandlers;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+@ResponseStatus(HttpStatus.BAD_REQUEST)
+public class MissingDetailsException extends RuntimeException{
+
+    public MissingDetailsException(String message){
+        super(message);
+    }
+
+}
